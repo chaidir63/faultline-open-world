@@ -21,3 +21,4 @@ const dossier = buildDossier(destination, {
   game_path_max_bytes: 1000,
 });
 writeFileSync(resolve(destination, 'dossier.json'), dossier);
+console.log(`dossier.json: ${Buffer.byteLength(dossier, 'utf8')} bytes`);
